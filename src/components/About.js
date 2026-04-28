@@ -13,17 +13,17 @@ const About = () => {
         <article className="about-info">
           <h3>explore the difference</h3>
           <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aspernatur
-            quisquam harum nam cumque temporibus explicabo dolorum sapiente odio
-            unde dolor?
+            At Backroads, we believe travel should be more than sightseeing. Our
+            expert guides take you off the beaten path to experience the true
+            culture, cuisine, and landscapes of every destination.
           </p>
           <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aspernatur
-            quisquam harum nam cumque temporibus explicabo dolorum sapiente odio
-            unde dolor?
+            With over a decade of experience crafting immersive journeys across
+            Asia, we handle every detail so you can focus on what matters most —
+            creating memories that last a lifetime.
           </p>
-          <a href="#about" className="btn">
-            read more
+          <a href="#tours" className="btn">
+            our tours
           </a>
         </article>
       </div>

@@ -4,8 +4,8 @@ const Hero = () => {
       <div className="hero-banner">
         <h1>continue exploring</h1>
         <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae
-          explicabo debitis est autem dicta.
+          Discover breathtaking destinations across Asia. From ancient temples
+          to tropical coastlines — your next adventure starts here.
         </p>
         <a href="#tours" className="btn hero-btn">
           explore tours

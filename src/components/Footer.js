@@ -33,8 +33,8 @@ const Footer = () => {
         })}
       </ul>
       <p className="copyright">
-        copyright &copy; Backroads travel tours company
-        <span id="date"> {new Date().getFullYear()} </span> all rights reserved
+        &copy; <span>{new Date().getFullYear()}</span> Backroads Travel Tours.
+        All rights reserved.
       </p>
     </footer>
   );
